@@ -1,7 +1,7 @@
 import { CONTAS } from './seed.js';
 // Login da demonstração: contas de teste, qualquer senha; nada sai do navegador
 const CH = 'demo_frade_auth', CC = 'demo_frade_contas';
-const base = { contas: CONTAS, padrao: 'gerente@demo.com' };
+const base = { contas: CONTAS, padrao: '' };
 let extras = {}; try { extras = JSON.parse(localStorage.getItem(CC) || '{}'); } catch (e) {}
 const contas = () => ({ ...base.contas, ...extras });
 const fazUser = (uid, email) => ({ uid, email, emailVerified: true, displayName: null, isAnonymous: false, providerData: [], metadata: {}, getIdToken: async () => 'demo', getIdTokenResult: async () => ({ token: 'demo', claims: {} }), reload: async () => {}, delete: async () => {} });

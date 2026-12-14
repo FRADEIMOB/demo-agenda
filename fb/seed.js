@@ -45,8 +45,8 @@ export function gerarSeed() {
     put('usuarios/' + uid, { profile: { name: nome, nameSet: true, color: '#E65100', theme: 'auto', notif: false, notifMin: 15 }, tasks: [] });
   });
   contas['novo@demo.com'] = 'u_novo';
-  put('perfis/u_novo', { nome: 'Lucas Vieira', email: 'novo@demo.com', telefone: '(00) 98888-7777', papel: 'corretor', status: 'pendente', equipe: '', criadoEm: ts(dia(-1), 16) });
-  put('usuarios/u_novo', { profile: { name: 'Lucas Vieira', nameSet: true, color: '#E65100', theme: 'auto', notif: false, notifMin: 15 }, tasks: [] });
+  put('perfis/u_novo', { nome: 'Novo Teste', email: 'novo@demo.com', telefone: '(00) 98888-7777', papel: 'corretor', status: 'pendente', equipe: '', criadoEm: ts(dia(-1), 16) });
+  put('usuarios/u_novo', { profile: { name: 'Novo Teste', nameSet: true, color: '#E65100', theme: 'auto', notif: false, notifMin: 15 }, tasks: [] });
   put('config/instalacao', { gerenteUid: 'u_ger', em: inicio });
   const pessoa = uid => { const p = P.find(x => x[0] === uid); return { uid, nome: p[1], papel: p[2], equipe: p[3] }; };
   const corretores = P.filter(p => p[2] === 'corretor').map(p => pessoa(p[0]));
