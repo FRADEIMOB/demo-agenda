@@ -1,6 +1,6 @@
 // Banco local da demonstração: mesma API usada pelo app, dados só neste navegador
 const CHAVE = 'demo_frade_db_v1';
-const SEED_VER = '3';
+const SEED_VER = '4';
 let D = new Map();
 
 async function carregar() {
@@ -109,8 +109,8 @@ const pegar = (o, f) => f === '__name__' ? o.__id : f.split('.').reduce((a, k) =
 const mudados = new Set();
 function aplicar(op) {
   const p = op.ref.path;
-  // demonstração: quem cria o primeiro acesso já entra como administrador, aprovado
-  if (op.t === 'set' && /^perfis\/demo/.test(p) && op.data && op.data.status === 'pendente') op = { ...op, data: { ...op.data, papel: 'gerente', status: 'ativo', aprovadoEm: Date.now(), aprovadoPor: 'demo' } };
+  // demonstração: a primeira conta criada vira a gestora do app; as próximas entram pendentes e ela aprova e escolhe o cargo
+  if (op.t === 'set' && /^perfis\/demo/.test(p) && op.data && op.data.status === 'pendente' && ![...D.keys()].some(k => /^perfis\/demo/.test(k) && k !== p)) op = { ...op, data: { ...op.data, papel: 'gerente', status: 'ativo', aprovadoEm: Date.now(), aprovadoPor: 'demo' } };
   if (op.t === 'del') { D.delete(p); }
   else if (op.t === 'set') {
     if (op.opt && (op.opt.merge || op.opt.mergeFields)) D.set(p, mesclar(clone(D.get(p)) || {}, op.data));

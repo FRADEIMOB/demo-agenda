@@ -30,7 +30,7 @@ export async function createUserWithEmailAndPassword(a, email, senha) {
   try { localStorage.setItem(CC, JSON.stringify(extras)); } catch (e) {}
   auth.currentUser = fazUser(uid, email); guardar(); avisar(); return { user: auth.currentUser };
 }
-export async function signOut() { auth.currentUser = null; guardar(); avisar(); }
+export async function signOut() { auth.currentUser = null; guardar(); setTimeout(() => location.reload(), 150); }
 export async function sendPasswordResetEmail() {}
 export async function updatePassword() {}
 export async function reauthenticateWithCredential() { return { user: auth.currentUser }; }

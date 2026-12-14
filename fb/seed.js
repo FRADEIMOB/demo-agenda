@@ -15,7 +15,7 @@ const P = [
     ['u_sdr1', 'SDR Teste', 'sdr', 'eq1', 'sdr@demo.com'],
     ['u_sdr2', 'SDR Teste 2', 'sdr', 'eq2', 'sdr2@demo.com']
   ];
-export const CONTAS = Object.fromEntries([...P.map(p => [p[4], p[0]]), ['novo@demo.com', 'u_novo']]);
+export const CONTAS = Object.fromEntries([...P.filter(p => p[2] !== 'gerente').map(p => [p[4], p[0]]), ['novo@demo.com', 'u_novo']]);
 export function gerarSeed() {
   let semente = 20261214;
   const rnd = () => { semente = (semente * 1103515245 + 12345) % 2147483648; return semente / 2147483648; };
