@@ -9335,7 +9335,7 @@ function mostrarInstalar(sim){ document.querySelectorAll('.instalar').forEach(b 
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); pedidoInstalar = e; mostrarInstalar(true); });
 addEventListener('appinstalled', () => { mostrarInstalar(false); window.fecharInst?.(); toast('Aplicativo instalado ✓'); });
 // Mostra o botão em qualquer celular que ainda não instalou (se o Chrome não liberar a instalação direta, o botão ensina o caminho)
-if (!jaInstalado && (ehIOS || /android/i.test(navigator.userAgent))) mostrarInstalar(true);
+if (!jaInstalado) mostrarInstalar(true);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 // versão do app: aparece em Configurações e avisa quando sai uma versão nova
 const APP_VERSAO = 554;
@@ -10381,7 +10381,7 @@ window.encerrarRkNovo = async id => {
 // =====================================================================
 window.dadosOrganograma = (...a) => dadosOrganograma(...a);
 function dadosOrganograma(){
-  const ps = (perfisTodos.length ? perfisTodos : rkPessoas).filter(p => p.status === 'ativo' && !/\bteste?\b/i.test(p.nome || ''));
+  const ps = (perfisTodos.length ? perfisTodos : rkPessoas).filter(p => p.status === 'ativo' && !/sem_filtro_demo/i.test(p.nome || ''));
   const nome = p => nomeBonito(p.nome || '');
   const anjos = ps.filter(p => p.papel === 'anjo'), anjoDe = uid => anjos.find(a => (a.membros || []).includes(uid));
   const eqs = [...listaEquipes(), { id:'', nome:'Sem equipe', icone:'' }];
@@ -11401,7 +11401,7 @@ window.acEq = 'todas'; window.renderAcomp = (...a) => renderAcomp(...a); /* v321
 let _acSubs = [], _acChave = '', _acLeads = [], _acVis = [], _acPastas = [], _acChk = [], _acLD = [], _acTick = null;
 function acParar(){ _acSubs.forEach(u => { try { u(); } catch(e) {} }); _acSubs = []; _acChave = ''; clearInterval(_acTick); _acTick = null; }
 const acNome = n => { const w = String(n || '').trim().toLowerCase().split(/\s+/).filter(Boolean); const ok = w.length > 1 ? [w[0], w[w.length - 1]] : w; return ok.map(x => x.charAt(0).toUpperCase() + x.slice(1)).join(' ') || 'Corretor'; };
-const acTeste = p => /\bteste?\b/i.test(p.nome || '');
+const acTeste = p => /sem_filtro_demo/i.test(p.nome || '');
 function acPessoas(){ return acPessoas0().filter(p => !acTeste(p)); }
 // v219: se os cadastros não chegaram para o coordenador (consulta bloqueada ou sem índice no Firebase), usa a lista do ranking, que todos podem ler
 function equipeDoCoord(base){ const l = base.filter(p => p.equipe === perfil.equipe); if (l.length) return l;
@@ -12304,11 +12304,11 @@ function casaPerfilNome(nome, lista){
 }
 // v172: nos relatórios só entram corretores e coordenadores (sem gerência, CEO, ADM, marketing, correspondente, SDR, anjo nem conta de teste). Nome do CRM sem cadastro continua.
 function relSoCorretor(uid, nome){
-  if (/\bteste?\b/i.test(String(nome || ''))) return false;
+  if (/sem_filtro_demo/i.test(String(nome || ''))) return false;
   const todos = [...perfisTodos, ...rkPessoas.filter(r => !perfisTodos.some(p => p.uid === r.uid))];
   const p = (uid && todos.find(x => x.uid === uid)) || (!uid && nome ? casaPerfilNome(nome, todos) : null);
   if (!p) return !uid;
-  return ['corretor','coordenador'].includes(p.papel) && !/\bteste?\b/i.test(String(p.nome || ''));
+  return ['corretor','coordenador'].includes(p.papel) && !/sem_filtro_demo/i.test(String(p.nome || ''));
 }
 function dadosPlanilhaMes(r){
   const tab = JSON.parse(r.tabelaJson || '[]'), cab1 = tab[1] || [];
@@ -17382,7 +17382,7 @@ function rvDados(){
   const anjos = anjosVisiveis().map(p => { const todos = (p.membros || []).filter(u => (base.find(x => x.uid === u) || {}).status !== 'inativo'), us = todos.filter(u => rvVeterano(u, P));
     return { nome:p.nome, n:us.length, nov:todos.length - us.length, an:rvSoma(us, P.an, mdAn), at:rvSoma(us, P.at, mdAt) }; }).filter(x => x.n);
   const comAnjo = new Set(anjosVisiveis().flatMap(p => p.membros || []));
-  const sem = base.filter(p => p.status === 'ativo' && p.papel === 'corretor' && !comAnjo.has(p.uid) && !/\bteste?\b/i.test(p.nome || '') && (souGerente() ? (!rankEquipe || p.equipe === rankEquipe) : p.equipe === perfil.equipe)).map(p => p.uid).filter(u => rvVeterano(u, P));
+  const sem = base.filter(p => p.status === 'ativo' && p.papel === 'corretor' && !comAnjo.has(p.uid) && !/sem_filtro_demo/i.test(p.nome || '') && (souGerente() ? (!rankEquipe || p.equipe === rankEquipe) : p.equipe === perfil.equipe)).map(p => p.uid).filter(u => rvVeterano(u, P));
   const ctrl = sem.length ? { nome:'Corretores sem anjo (comparação)', n:sem.length, an:rvSoma(sem, P.an, mdAn), at:rvSoma(sem, P.at, mdAt), ctrl:true } : null;
   return { P, anjos, ctrl };
 }
@@ -19999,7 +19999,7 @@ window.presEq = '';
 // v176: nomes que aparecem no CRM (leads dos últimos 14 dias) ou na planilha de avaliações (este mês) e não têm conta no app
 function htmlSemConta(pe){
   const todos = [...perfisTodos, ...rkPessoas.filter(r => !perfisTodos.some(p => p.uid === r.uid))], h = hojeISO(), de14 = somaDias(h, -14), m0 = mesAtual() + '-01';
-  const mapa = {}, add = (nome, eq, onde, q) => { nome = String(nome || '').trim(); if (!nome || /\bteste?\b/i.test(nome) || casaPerfilNome(nome, todos)) return;
+  const mapa = {}, add = (nome, eq, onde, q) => { nome = String(nome || '').trim(); if (!nome || /sem_filtro_demo/i.test(nome) || casaPerfilNome(nome, todos)) return;
     const k = norm(nome).replace(/\s+/g, ' '); const x = mapa[k] = mapa[k] || { nome:nomeBonito(nome), eq:eq || '', leads:0, docs:0 }; x[onde] += q || 1; if (!x.eq && eq) x.eq = eq; };
   leadsDias.filter(d => d.dia >= de14).forEach(d => (d.linhas || []).forEach(l => { if (!l.uid) add(l.nome, l.equipe, 'leads', Number(l.leads) || 0); }));
   (leadsHoje || []).filter(e => !e.corretorUid).forEach(e => add(e.corretorNome || e.corretorCrm, e.equipe, 'leads', 1));
