@@ -3094,6 +3094,42 @@ html.dark .nt-bfp-tx{color:#e6eef5}
 .ac-res{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:16px}.ac-res div{padding:12px;border-radius:14px;background:var(--card);border:1px solid var(--border);text-align:center}
 .ac-res b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.ac-res b small{font-size:14px;color:var(--muted)}.ac-res span{font-size:12px;color:var(--muted)}.ac-res .tem b{color:var(--danger)}
 .ac-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.cf-sheet{max-height:92vh;display:flex;flex-direction:column}.cf-top{position:relative}.cf-x{all:unset;cursor:pointer;position:absolute;right:16px;top:14px;color:#fff;opacity:.8;font-size:18px;padding:4px 8px}
+.cf-corpo{padding:16px 20px 22px;overflow:auto}.cf-dados{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}.cf-i small{display:block;font-size:11.5px;color:var(--text2);font-weight:600}.cf-i b{font-size:14px}
+.cf-acoes{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}.cf-bt{flex:1;display:inline-flex;align-items:center;justify-content:center;min-width:100px;padding:11px 12px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none}a.cf-bt{border:1px solid var(--border)!important;color:var(--text)!important;background:var(--card)!important}a.cf-bt:first-child{color:#128c4a!important;border-color:color-mix(in srgb,#25d366 45%,var(--border))!important;background:color-mix(in srgb,#25d366 10%,var(--card))!important}
+.cf-sec h4{margin:16px 0 6px;font-size:13px;font-weight:800;color:var(--text2);display:flex;gap:6px;align-items:center}.cf-sec h4 em{font-style:normal;background:var(--soft,#eef0f5);border-radius:99px;padding:0 8px;font-size:12px}
+.cf-l{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--border)}.cf-l>span:nth-child(2){flex:1;min-width:0}.cf-l b{display:block;font-size:13.5px}.cf-l small{font-size:12px;color:var(--text2)}.cf-l[role=button]{cursor:pointer}
+.cf-st{flex:none;font-size:10.5px;font-weight:800;padding:4px 8px;border-radius:8px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);max-width:118px;text-align:center}
+.cf-av{justify-content:space-between;align-items:flex-start}.cf-av>span:first-child{display:flex;flex-direction:column;gap:6px;min-width:0}.cf-av .cf-st{white-space:nowrap;max-width:none;font-size:11px}
+.cf-nome{display:flex;gap:8px;margin-bottom:12px}.cf-nome .cf-txt{flex:1;min-height:0;margin:0}
+.cf-hist{display:flex;flex-wrap:wrap;gap:4px}.cf-hist i{font-style:normal;font-size:11px;color:var(--muted,#64748b);background:rgba(100,116,139,.1);border-radius:6px;padding:2px 7px}
+.cw-it small em.ok{color:#059669}
+.cw-hoje{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 14px;padding:14px 18px;border-radius:18px;background:linear-gradient(135deg,#0b2545,#13315c);color:#fff;box-shadow:0 8px 22px rgba(11,37,69,.22)}.cw-hoje-ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.12);color:#ff9a5a}.cw-hoje-ic svg{width:22px;height:22px}.cw-hoje-t{flex:1;min-width:0}.cw-hoje-t b{display:block;font-size:16px}.cw-hoje-t small{font-size:13px;color:#c7d2e3}.cw-hoje-seta{font-size:24px;opacity:.7}
+.cw-fb{display:block;margin-top:3px;color:var(--text)!important;font-style:italic}.cw-fb i{font-style:normal;color:var(--muted);font-size:11px}.cw-fb.sem{color:#b45309!important;font-style:normal;font-weight:600;font-size:11.5px}
+.cf-fb{background:color-mix(in srgb,var(--accent) 5%,transparent);border-radius:14px;padding:2px 12px 12px;margin-top:12px}.cf-fbi{padding:8px 0;border-top:1px solid var(--border)}.cf-fbi p{margin:0;font-size:14px;white-space:pre-wrap}.cf-fbi small{font-size:11.5px;color:var(--text2)}.cf-txt{width:100%;box-sizing:border-box;margin-top:8px;border:1px solid var(--border);border-radius:12px;padding:10px 12px;font:inherit;font-size:14px;background:var(--card);color:var(--text);resize:vertical}.cf-fbbt{margin-top:8px}
+.tc-fundo{position:fixed;inset:0;z-index:9999;background:rgba(10,20,40,.55);display:flex;align-items:flex-end;justify-content:center;animation:tcIn .25s ease}
+@keyframes tcIn{from{opacity:0}to{opacity:1}}
+.tc-sheet{width:min(460px,100%);background:var(--card);border-radius:22px 22px 0 0;overflow:hidden;box-shadow:0 -20px 50px rgba(0,0,0,.3)}
+@media (min-width:700px){.tc-fundo{align-items:center}.tc-sheet{border-radius:22px}}
+.tc-top{background:#0b2545;color:#fff;padding:22px 22px 18px}.tc-top small{display:block;font-size:12px;font-weight:700;color:#ff9a5a;letter-spacing:.02em}.tc-top b{display:block;font-size:22px;font-weight:800;margin-top:4px}
+.tc-corpo{padding:20px 22px 6px;min-height:230px}.tc-corpo p{font-size:15px;line-height:1.5;color:var(--text2);margin:10px 0}.tc-ico{font-size:46px;line-height:1}
+.tc-l{list-style:none;margin:0;padding:0;display:grid;gap:11px}.tc-l li{display:flex;gap:11px;align-items:flex-start}.tc-l i{flex:none;width:12px;height:12px;border-radius:4px;margin-top:4px}.tc-l b{display:block;font-size:14.5px}.tc-l small{font-size:13px;color:var(--text2)}
+.tc-mock{border:1px solid var(--border);border-radius:14px;padding:12px 14px}.tc-row{display:flex;gap:11px;align-items:center}.tc-row>span:nth-child(2){flex:1}.tc-row b{display:block;font-size:14px}.tc-row em{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;font-style:normal}.tc-row em i{font-style:normal;font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:7px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.tc-av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--card))}.tc-seta{color:var(--muted);font-size:20px}
+.tc-bts{display:flex;gap:8px;flex-wrap:wrap}.tc-b{font-size:13px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--border);color:var(--text2)}.tc-b.ok{color:#059669;border-color:color-mix(in srgb,#059669 40%,var(--border))}.tc-z{font-size:13px;font-weight:700;padding:7px 12px;border-radius:99px;color:#128c4a;background:color-mix(in srgb,#25d366 15%,transparent)}
+.tc-pe{display:flex;align-items:center;justify-content:space-between;padding:14px 22px 20px;gap:10px}.tc-pe>span:last-child{display:flex;gap:8px}.tc-dots{display:flex;gap:6px}.tc-dots i{width:7px;height:7px;border-radius:99px;background:var(--border)}.tc-dots i.on{width:20px;background:var(--accent)}
+.cw-tot{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:14px;background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(15,23,42,.04)}.cw-tot button{all:unset;cursor:pointer;padding:14px 16px;border-left:1px solid var(--border);position:relative}.cw-tot button:first-child{border-left:0}.cw-tot button:hover{background:color-mix(in srgb,var(--c) 4%,transparent)}.cw-tot button.on{background:color-mix(in srgb,var(--c) 8%,transparent)}.cw-tot button.on::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--c)}.cw-tot b{display:block;font-size:26px;font-weight:800;line-height:1.1;color:var(--c);letter-spacing:-.02em}.cw-tot span{font-size:11.5px;font-weight:600;color:var(--text2)}
+.cw-chips{display:flex;gap:8px;overflow-x:auto;margin:0 0 12px;padding-bottom:2px;scrollbar-width:none}.cw-chips::-webkit-scrollbar{display:none}.cw-chips button{all:unset;cursor:pointer;flex:none;padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--border);font-size:13.5px;font-weight:700;color:var(--text2)}.cw-chips button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.cw-lista{padding:0;overflow:hidden;border-radius:16px}.cw-row{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;width:100%;padding:14px 18px;border-top:1px solid var(--border);transition:background .15s}.cw-row:first-child{border-top:0}.cw-row:hover{background:color-mix(in srgb,var(--accent) 5%,transparent)}
+.cw-av{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:800;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 18%,var(--card)),color-mix(in srgb,var(--accent) 6%,var(--card)));color:var(--accent)}.cw-av.g{width:34px;height:34px}
+.cw-nm{flex:1;min-width:0}.cw-nm b{display:block;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cw-nm small{font-size:12px;color:var(--text2)}
+.cw-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}.cw-tags i{font-style:normal;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:7px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,transparent)}.cw-tags i.ok{--c:#059669}.cw-tags i.parado{--c:#64748b}img.cw-av{object-fit:cover}
+.cw-bx{all:unset;cursor:pointer;flex:none;font-size:12px;font-weight:700;padding:6px 10px;border-radius:9px;border:1px solid var(--border);color:var(--text2)}.cw-bx.ok{color:#059669;border-color:color-mix(in srgb,#059669 35%,var(--border))}
+.cw-bd{display:flex;gap:5px}.cw-bd i{font-style:normal;min-width:26px;height:24px;padding:0 6px;box-sizing:border-box;border-radius:8px;display:grid;place-items:center;font-size:12.5px;font-weight:800;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.cw-bd i.z{color:var(--muted);background:transparent;opacity:.45}.cw-seta{color:var(--muted);font-size:20px}
+.cw-cab{display:flex;align-items:center;gap:12px;margin-bottom:14px}.cw-cab b{font-size:20px;letter-spacing:-.01em}.cw-cab .cw-av{width:44px;height:44px}.cw-volta{all:unset;cursor:pointer;font-weight:700;font-size:13px;color:var(--accent);padding:6px 10px;border-radius:10px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.cw-tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px;padding-bottom:2px}.cw-tabs button{all:unset;cursor:pointer;flex:1 0 auto;min-width:110px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:11px 14px;box-shadow:0 1px 2px rgba(15,23,42,.04)}.cw-tabs button b{display:block;font-size:20px;font-weight:800;color:var(--c)}.cw-tabs button span{font-size:11.5px;font-weight:700;color:var(--text2)}.cw-tabs button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,var(--card))}
+.cw-itens{padding:2px 0}.cw-it{display:flex;align-items:center;gap:10px;padding:13px 18px;border-top:1px solid var(--border);cursor:pointer}.cw-it:hover,.cw-row:hover{background:color-mix(in srgb,var(--accent) 4%,transparent)}.cw-itens{border-radius:16px;overflow:hidden}.cw-it:first-child{border-top:0}.cw-it span{flex:1;min-width:0}.cw-it b{display:block;font-size:14px}.cw-it small{font-size:12px;color:var(--text2)}.cw-it small em{font-style:normal;color:#d97706;font-weight:700}
+.cw-zap{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,#25d366 14%,transparent);color:#128c4a}.cw-zap svg{width:17px;height:17px}.cw-ok{padding:22px;text-align:center;color:var(--muted);font-weight:600}
+@media(max-width:700px){.cw-tot{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.cw-tot div{padding:8px 6px}.cw-tot b{font-size:18px}.cw-tot span{font-size:10px;display:block;line-height:1.2}.cw-tot button{padding:8px 6px}.cw-tags i{font-size:11px;padding:2px 6px}.cw-bd i{min-width:22px;height:22px;font-size:11.5px;padding:0 4px}.cw-bd{gap:3px}.cw-row{padding:11px 12px;gap:9px}.cw-av{width:32px;height:32px;font-size:12px}}
 .ac-card{display:flex;flex-direction:column;gap:12px;padding:16px}.ac-card.alerta{border-color:color-mix(in srgb,var(--danger) 40%,var(--border))}
 .ac-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.ac-top b{font-size:15.5px}.ac-top small{display:block;font-size:12px;color:var(--muted);margin-top:2px}.ac-top i{font-style:normal;font-weight:700}
 .ac-ok{color:var(--ok)}.ac-nao{color:var(--danger)}
@@ -4401,6 +4437,7 @@ function natalTema(v){ try { if (v) localStorage.setItem('natalTema', v); else l
     <nav class="nav">
       <div class="nav-title">Dia a dia</div>
       <button data-view="hoje" onclick="setView('hoje')"><i data-ic="home"></i>Hoje<span class="count" id="cHoje">0</span></button>
+      <button data-view="carteira" class="cart-nav hide" onclick="setView('carteira')"><i data-ic="carteira"></i><span class="cart-rot">Carteira dos afilhados</span><span class="count" id="cCart"></span></button>
       <button data-view="tarefas" onclick="setView('tarefas')"><i data-ic="list"></i>Tarefas<span class="count" id="cTarefas">0</span></button>
       <button data-view="calendario" onclick="setView('calendario')"><i data-ic="cal"></i>Calendário</button>
       <button data-view="whatsapp" class="zap-nav hide" onclick="setView('whatsapp')"><i data-ic="wa"></i>WhatsApp <small class="zap-teste" id="zapTesteTag">teste</small><span class="count red hide" id="cZap">0</span></button>
@@ -4471,7 +4508,7 @@ function natalTema(v){ try { if (v) localStorage.setItem('natalTema', v); else l
         <div class="page-head"><div><h1 id="saudacao"></h1><div class="sub" id="hojeData"></div></div><button class="btn btn-ghost gest hide" id="btAvisoHoje" onclick="novoAviso()">Publicar aviso</button></div>
         <div id="agendaHoje"></div>
         <div id="dzHojeFaixa"></div>
-        <div id="bfHojeFaixa"></div>
+        <div id="cwHojeFaixa"></div><div id="bfHojeFaixa"></div>
         <details class="avx hide" id="avxBox"><summary class="avx-s"><span class="avx-n" id="avxN">0</span><span class="avx-t"><b id="avxTit">Avisos</b><small id="avxSub"></small></span><span class="avx-seta" aria-hidden="true">›</span></summary>
           <div class="avx-c"><div id="avisosHoje"></div><div id="anjoTopoHoje"></div><div id="conviteNotif"></div></div></details><!-- v489: avisos juntos num bloco que abre ao tocar -->
         <div class="hoje-topo">
@@ -4978,6 +5015,10 @@ function natalTema(v){ try { if (v) localStorage.setItem('natalTema', v); else l
       <section class="view" id="v-acomp">
         <div class="page-head"><div><h1>Meus corretores</h1><div class="sub" id="acSub">Tudo dos corretores que você acompanha, ao vivo.</div></div><div class="ph-acoes" id="acFiltros"></div></div>
         <div id="acResumo"></div><div id="acCorpo"></div><div id="acAgenda" class="ac-agenda-fim"></div>
+      </section>
+      <section class="view" id="v-carteira">
+        <div class="page-head"><div><h1>Carteira dos afilhados</h1></div><div class="ph-acoes" id="cwFiltros"></div></div>
+        <div id="cwResumo"></div><div id="cwCorpo"></div>
       </section>
       <section class="view" id="v-funil">
         <div class="page-head"><div><h1>Funil de ligações</h1><div class="sub" id="flSub">Da ligação ao fechamento.</div></div><div class="ph-acoes" id="flFiltros"></div></div>
@@ -6404,6 +6445,7 @@ function natalTema(v){ try { if (v) localStorage.setItem('natalTema', v); else l
       <button class="nao-sdr" onclick="fechar('menuModal');setView('avaliacoes')"><i data-ic="prancheta"></i>Avaliações de crédito</button>
       <button class="an-nav hide" onclick="fechar('menuModal');setView('analises')"><i data-ic="pasta"></i>Correspondente (teste)</button>
       <button class="acomp-nav hide" onclick="fechar('menuModal');setView('acomp')"><i data-ic="eye"></i>Meus corretores</button>
+      <button class="cart-nav hide" onclick="fechar('menuModal');setView('carteira')"><i data-ic="carteira"></i><span class="cart-rot">Carteira dos afilhados</span></button>
       <button class="funil-nav hide" onclick="fechar('menuModal');setView('funil')"><i data-ic="trend"></i>Funil de ligações</button>
       <button onclick="fechar('menuModal');setView('simulador')"><i data-ic="calc"></i>Simulador Caixa</button>
       <button class="gerente-only hide" onclick="fechar('menuModal');abrirSimIA()"><i data-ic="spark"></i>IA atendente (teste)</button>
@@ -6854,7 +6896,7 @@ function toast(texto, acao, fn, chave){
 
 // ================= Navegação =================
 const VIEW_SALVA = (() => { try { return sessionStorage.getItem('fradeView') || ''; } catch(e) { return ''; } })();
-const TITULOS = {rh:'RH', bvisitas:'Bolsão de visitas', loja:'Loja Frade', sdrcomp:'Competição SDR', salao:'Desafio relâmpago', blackfriday:'Black Friday', anjos:'Anjos', sdrs:'SDR', reservas:'Reservas', acomp:'Meus corretores', marketing:'Marketing', simulador:'Simulador Caixa', tvrank:'Rankings na TV', funil:'Funil de ligações', bolsao:'Bolsão', analises:'Correspondente', aulas:'Aulas', recepcao:'Recepção', sorteio:'Sorteio', comissoes:'Minhas comissões', financeiro:'Financeiro', whatsapp:'WhatsApp', ranking:'Ranking', empreendimentos:'Imóveis', apresentacao:'Apresentação', assistente:'Assistente', vendas:'Vendas', resumo:'Resumo do dia', desempenho:'Desempenho', painel:'Painel executivo', avaliacoes:'Avaliações', hoje:'Hoje', tarefas:'Tarefas', calendario:'Calendário', relatorios:'Relatórios', config:'Configurações', visitas:'Visitas', corretores:'Corretores', cartas:'Cartas aprovadas'};
+const TITULOS = {carteira:'Carteira dos afilhados', rh:'RH', bvisitas:'Bolsão de visitas', loja:'Loja Frade', sdrcomp:'Competição SDR', salao:'Desafio relâmpago', blackfriday:'Black Friday', anjos:'Anjos', sdrs:'SDR', reservas:'Reservas', acomp:'Meus corretores', marketing:'Marketing', simulador:'Simulador Caixa', tvrank:'Rankings na TV', funil:'Funil de ligações', bolsao:'Bolsão', analises:'Correspondente', aulas:'Aulas', recepcao:'Recepção', sorteio:'Sorteio', comissoes:'Minhas comissões', financeiro:'Financeiro', whatsapp:'WhatsApp', ranking:'Ranking', empreendimentos:'Imóveis', apresentacao:'Apresentação', assistente:'Assistente', vendas:'Vendas', resumo:'Resumo do dia', desempenho:'Desempenho', painel:'Painel executivo', avaliacoes:'Avaliações', hoje:'Hoje', tarefas:'Tarefas', calendario:'Calendário', relatorios:'Relatórios', config:'Configurações', visitas:'Visitas', corretores:'Corretores', cartas:'Cartas aprovadas'};
 window.setView = v => { document.documentElement.classList.remove("fab-aberto");
   if (v === 'corretores' && !podeGerir() && !abaLiberada('corretores')) v = 'hoje';
   if (v === 'painel' && !souDirecao()) v = 'hoje';
@@ -6862,6 +6904,7 @@ window.setView = v => { document.documentElement.classList.remove("fab-aberto");
   if (v === 'sdrs' && (!souGerente() || souCeo())) v = 'hoje';
   if (v === 'funil' && !podeFunil()) v = 'hoje';
   if (v === 'acomp' && !podeAcomp()) v = 'hoje';
+  if (v === 'carteira' && !podeCarteira()) v = 'hoje';
   if (souTv()) v = 'tvrank'; // v543: o login da TV só abre o ranking
   if (v === 'tvrank' && !podeGerir() && !abaLiberada('tvrank') && !souTv()) v = 'hoje';
   document.documentElement.classList.toggle('modo-tvr', v === 'tvrank');
@@ -7090,7 +7133,8 @@ function _renderAgora(){
   // ----- RELATÓRIOS -----
   if (view === 'relatorios') { renderRelatorios(stk); renderRelGestao(); }
   if (view === 'funil') renderFunilLig();
-  if (view === 'acomp') renderAcomp(); else acParar();
+  try { tutCarteira(); } catch(e) {}
+  if (view === 'acomp') renderAcomp(); else if (view === 'carteira') renderCarteira(); else acParar();
   if (view === 'simulador') renderSimulador();
   if (view === 'tvrank') renderTvRank();
   if (view === 'config') renderAdm();
@@ -7951,6 +7995,7 @@ function renderPapel(){
   document.querySelectorAll('.zap-nav').forEach(e => e.classList.toggle('hide', !podeZap() && !abaLiberada('whatsapp')));
   document.querySelectorAll('.funil-nav').forEach(e => e.classList.toggle('hide', !podeFunil()));
   document.querySelectorAll('.acomp-nav').forEach(e => e.classList.toggle('hide', !podeAcomp()));
+  document.querySelectorAll('.cart-nav').forEach(e => e.classList.toggle('hide', !podeCarteira())); document.querySelectorAll('.cart-rot').forEach(e => e.textContent = cwSoEu() ? 'Minha carteira' : 'Carteira dos afilhados');
   aplicarAbasOcultas();
 }
 function bannerAcesso(){
@@ -9293,7 +9338,7 @@ addEventListener('appinstalled', () => { mostrarInstalar(false); window.fecharIn
 if (!jaInstalado && (ehIOS || /android/i.test(navigator.userAgent))) mostrarInstalar(true);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 // versão do app: aparece em Configurações e avisa quando sai uma versão nova
-const APP_VERSAO = 545;
+const APP_VERSAO = 554;
 (() => {
   const el = document.getElementById('verApp'); if (el) el.textContent = 'Versão do app: v' + APP_VERSAO;
   let avisado = false;
@@ -11374,7 +11419,7 @@ function acPessoas0(){
 function acAssinar(){
   const h = hojeISO(), uids = acPessoas().map(p => p.uid).slice(0, 30), ch = h + '|' + (souGerente() ? 'g' : souCoord() ? 'c' + perfil.equipe : 'a' + uids.join(','));
   if (ch === _acChave) return; acParar(); _acChave = ch;
-  const ouve = (q, f) => _acSubs.push(onSnapshot(q, s => { f(s.docs.map(d => ({ id:d.id, ...d.data() }))); if (view === 'acomp') renderAcomp(true); }, e => console.warn('acomp', e.code || e.message)));
+  const ouve = (q, f) => _acSubs.push(onSnapshot(q, s => { f(s.docs.map(d => ({ id:d.id, ...d.data() }))); if (view === 'acomp') renderAcomp(true); else if (view === 'carteira') renderCarteira(true); }, e => console.warn('acomp', e.code || e.message)));
   // leads de hoje
   if (souGerente()) _acLeads = null; // a gerência já tem os leads de hoje
   else if (souCoord()) ouve(query(collection(db,'leads_ev'), where('dia','==',h), where('equipe','==',perfil.equipe || '-')), l => _acLeads = l);
@@ -11586,6 +11631,171 @@ window.acVerLeads = uid => { const x = (window._acLinhas || []).find(y => y.p.ui
   $('acLdTit').textContent = 'Leads de hoje · ' + x.nome;
   $('acLdCorpo').innerHTML = x.ldsL.length ? x.ldsL.sort((a, b) => (b.em || 0) - (a.em || 0)).map(e => `<div class="ac-ld"><div><b>${esc(e.cliente || 'Contato sem nome')}</b><small>${e.em ? new Date(e.em).toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' }) : ''}${e.origem ? ' · ' + esc(e.origem) : ''}</small></div>${e.telefone ? `<a class="btn btn-ghost" href="https://wa.me/${soDig(e.telefone).replace(/^(?!55)/, '55')}" target="_blank" rel="noopener">WhatsApp</a>` : ''}</div>`).join('') : '<div class="muted">Nenhum lead hoje.</div>';
   abrir('acLdModal'); };
+// v546 (Allan, 14/12): carteira dos afilhados. Para cada corretor do anjo (ou da equipe, na gerência): aprovados que ainda não
+// visitaram, aprovados que visitaram e não fecharam, visitas realizadas sem venda, faltas sem remarcar e visitas pendentes
+let cwSel = '', cwFoco = '', cwFiltro = '';
+// v550 (Allan, 14/12): o corretor também abre a carteira (só os clientes dele) e deixa o feedback de cada cliente; o anjo lê
+const cwSoEu = () => souAtivo() && perfil?.papel === 'corretor';
+const podeCarteira = () => podeAcomp() || cwSoEu();
+window.podeCarteira = podeCarteira;
+// v550: atalho no topo do Hoje e número no menu, para o anjo (e o corretor) chegarem na carteira em um toque
+function cwResumoGeral(){ const ps = cwSoEu() ? [{ uid:uidAtual, nome:perfil.nome, papel:'corretor' }] : souAnjo() ? acPessoas() : [];
+  let n = 0, sem = 0; ps.forEach(p => { try { const x = cwDados(p); n += x.semVis.length + x.visSemVenda.length + x.realSem.length + x.faltou.length + x.pend.length; sem += [...x.semVis, ...x.visSemVenda, ...x.realSem, ...x.faltou].filter(o => !cwFbs(o.ref || o).length).length; } catch(e) {} });
+  return { n, sem, ps:ps.length }; }
+function htmlCwHoje(){
+  if (!(souAnjo() || cwSoEu())) return ''; const ag = Date.now(); let g = window._cwHC && ag - window._cwHC.t < 4000 ? window._cwHC.g : null; if (!g) { g = cwResumoGeral(); window._cwHC = { t:ag, g }; } if (!g.ps) return '';
+  const cn = $('cCart'); if (cn) cn.textContent = g.n || '';
+  return `<button type="button" class="cw-hoje" onclick="setView('carteira')"><span class="cw-hoje-ic">${IC.carteira}</span><span class="cw-hoje-t"><b>${cwSoEu() ? 'Minha carteira' : 'Carteira dos afilhados'}</b><small>${g.n ? `${g.n} cliente${g.n > 1 ? 's' : ''} parado${g.n > 1 ? 's' : ''}${g.sem ? ` · ${g.sem} sem atualização` : ''}` : 'Tudo em dia'}</small></span><span class="cw-hoje-seta">›</span></button>`; }
+const cwKey = ref => { try { const k = ckCli(ref)[0]; if (k) return k; } catch(e) {} const n = norm(ref.cliente || ref.nome || '').replace(/[^a-z0-9]+/g, '_').slice(0, 40); return n ? 'n_' + n : ''; };
+const cwFbs = ref => { const k = cwKey(ref); if (!k) return []; return (rankingAtiv || []).flatMap(r => ((r.fb || {})[k] || [])).filter(x => x && x.t).sort((a, b) => (b.em || 0) - (a.em || 0)); };
+window.cwSalvarFb = async () => { const ref = window._cwFichaObj, el = $('cwFbTxt'); if (!ref || !el) return; const t = el.value.trim(); if (!t) { el.focus(); return; }
+  const k = cwKey(ref); if (!k) { toast('Cliente sem telefone ou nome para guardar a atualização'); return; }
+  const m = mesAtual(), item = { t:t.slice(0, 600), em:Date.now(), por:perfil?.nome || '', uid:uidAtual };
+  try { await gravar(setDoc(doc(db,'ranking_ativ', m + '_' + uidAtual), { mes:m, uid:uidAtual, nome:perfil?.nome || '', equipe:perfil?.equipe || '', fb:{ [k]:arrayUnion(item) }, atualizadoEm:Date.now() }, { merge:true }));
+    const r0 = (rankingAtiv || []).find(r => r.id === m + '_' + uidAtual); if (r0) { r0.fb = r0.fb || {}; r0.fb[k] = [...(r0.fb[k] || []), item]; } else rankingAtiv.push({ id:m + '_' + uidAtual, mes:m, uid:uidAtual, fb:{ [k]:[item] } });
+    toast('Atualização salva'); cwFicha(window._cwFichaI); renderCarteira(true); } catch(e) { toast('Não foi possível salvar: ' + e.message); } };
+window.cwSalvarNome = async () => { const ref = window._cwFichaObj, el = $('cwNomeTxt'); if (!ref || !el) return; const t = el.value.trim().replace(/\s+/g, ' '); if (t.length < 3) { el.focus(); return; }
+  const k = cwKey(ref); if (!k) { toast('Cliente sem CPF ou telefone'); return; } const m = mesAtual();
+  try { await gravar(setDoc(doc(db,'ranking_ativ', m + '_' + uidAtual), { mes:m, uid:uidAtual, nome:perfil?.nome || '', equipe:perfil?.equipe || '', nm:{ [k]:t.slice(0, 80) }, atualizadoEm:Date.now() }, { merge:true }));
+    const r0 = (rankingAtiv || []).find(r => r.id === m + '_' + uidAtual); if (r0) { r0.nm = { ...(r0.nm || {}), [k]:t }; } else rankingAtiv.push({ id:m + '_' + uidAtual, mes:m, uid:uidAtual, nm:{ [k]:t } });
+    _cwIx = null; toast('Nome salvo'); cwFicha(window._cwFichaI); renderCarteira(true); } catch(e) { toast('Não foi possível salvar: ' + e.message); } };
+window.cwTab = k => { cwFoco = k; renderCarteira(true); };
+window.cwFilt = k => { cwFiltro = cwFiltro === k ? '' : k; renderCarteira(true); };
+window.cwEscolher = v => { cwSel = v; cwFoco = ''; renderCarteira(); window.scrollTo?.(0, 0); };
+window.cwSetFoco = f => { cwFoco = cwFoco === f ? '' : f; renderCarteira(); };
+const cwAbre = new Set(); window.cwMais = k => { cwAbre.add(k); renderCarteira(true); };
+const CW_SEC = [['semVis','Aprovado sem visita','#ea580c','aprovado sem visita','aprovados sem visita'],['visSemVenda','Aprovado que visitou','#7c3aed','aprovado visitou','aprovados visitaram'],['realSem','Visita sem venda','#2563eb','visita sem venda','visitas sem venda'],['faltou','Faltou','#dc2626','falta','faltas'],['pend','Pendente','#d97706','pendente','pendentes']];
+// v551: o cliente fica com quem tem o registro mais recente (avaliação ou visita); nome real no lugar de "Cliente CPF"
+// v552: índice único por cliente (CPF, telefone e nome) — dono atual e nome real calculados uma vez só
+let _cwIx = null, _cwIxCh = '';
+const cwChaves = o => { let l = []; try { l = ckCli(o); } catch(e) {} const n = (typeof fdNorm === 'function' ? fdNorm(o.cliente || o.nome || '') : norm(o.cliente || o.nome || '')); if (n.length > 5 && !cwRuim(o.cliente || o.nome || '')) l.push('n:' + n); return l; };
+function cwIx(){ const av = avaliacoes || [], vs = fdVisTodas(), ct = cartas || [], ra = rankingAtiv || [];
+  const ch = av.length + '|' + vs.length + '|' + ct.length + '|' + ra.length + '|' + (ra.reduce((s2, r) => s2 + Object.keys(r.nm || {}).length, 0));
+  if (_cwIx && ch === _cwIxCh) return _cwIx;
+  const ix = new Map(), pega = k => { let e = ix.get(k); if (!e) ix.set(k, e = { u:'', d:'', n:'' }); return e; };
+  const dono = (o, u, d) => { if (!u) return; cwChaves(o).forEach(k => { const e = pega(k); if (d > e.d) { e.d = d; e.u = u; } }); };
+  const nome = o => { const n = o.cliente || o.nome || ''; if (cwRuim(n)) return; cwChaves(o).forEach(k => { const e = pega(k); if (n.length > e.n.length) e.n = n; }); };
+  av.forEach(a => { let u = ''; try { u = uidDaAv(a); } catch(e) {} dono(a, u, a.data || ''); nome(a); });
+  vs.forEach(v => { if (v.status !== 'Cancelada') dono(v, v.corretorUid, v.criadoEm ? new Date(v.criadoEm).toISOString().slice(0, 10) : (v.date || '')); nome(v); });
+  ct.forEach(nome);
+  const salvos = {}; ra.forEach(r => Object.assign(salvos, r.nm || {}));
+  _cwIx = { ix, salvos }; _cwIxCh = ch; return _cwIx; }
+function cwUltDono(ref){ const { ix } = cwIx(); let best = null; cwChaves(ref).forEach(k => { const e = ix.get(k); if (e && e.u && (!best || e.d > best.d)) best = e; }); return best ? best.u : ''; }
+const cwRuim = n => !n || /cpf|^\s*cliente\s*$/i.test(n) || /^[\d.\-*\s]+$/.test(n);
+function cwNomeCli(ref){ const n0 = ref.cliente || ref.nome || ''; const { ix, salvos } = cwIx(); const k0 = cwKey(ref); if (k0 && salvos[k0]) return salvos[k0];
+  if (!cwRuim(n0)) return n0; let best = ''; cwChaves(ref).forEach(k => { const e = ix.get(k); if (e && e.n.length > best.length) best = e.n; }); return best || ''; }
+const cwCpf = c => { const d = soDig(c || ''); return d.length === 11 ? `${d.slice(0, 3)}.${d.slice(3, 6)}.${d.slice(6, 9)}-${d.slice(9)}` : ''; };
+function cwDados(p){
+  const h = hojeISO(), ini = mesAnterior(1) + '-01', ativa = v => v.status !== 'Cancelada';
+  const vis = fdVisTodas().filter(v => v.corretorUid === p.uid && ativa(v));
+  const vendas = new Set((rankingVendas || []).filter(v => !v.caiu).flatMap(v => v.ck || []));
+  const vendeu = o => { try { if (ckCli(o).some(k => vendas.has(k))) return true; } catch(e) {} return resAll().some(r => !r.caiu && fdMesmo(o, r)); };
+  const umPorCli = l => l.filter((v, i, arr) => arr.findIndex(o => fdMesmo(o, v)) === i);
+  const aprov = [];
+  (avaliacoes || []).filter(a => (a.corretorUid === p.uid || uidDaAv(a) === p.uid) && infoStatus(a.status).g === 'aprovado' && (a.aprovadoEm || a.data || '') >= ini)
+    .forEach(a => { if (!aprov.some(x => fdMesmo(a, x.ref))) aprov.push({ nome:a.nome || 'Cliente', d:a.aprovadoEm || a.data || '', tel:a.telefone || '', ref:a }); });
+  (cartas || []).filter(c => c.corretorUid === p.uid && !c.arquivado && ['Aprovada','Em negociação'].includes(c.status) && (c.data || '') >= ini)
+    .forEach(c => { if (!aprov.some(x => fdMesmo(c, x.ref))) aprov.push({ nome:c.cliente || 'Cliente', d:c.data || '', tel:c.telefone || '', ref:c }); });
+  aprov.forEach(a => { a.nome = cwNomeCli(a.ref) || 'Cliente sem nome'; a.semNome = !cwNomeCli(a.ref); });
+  const doOutro = o => { const u = cwUltDono(o); return !!u && u !== p.uid; };
+  const semVenda = aprov.filter(a => !vendeu(a.ref) && !doOutro(a.ref)).sort((a, b) => (b.d || '').localeCompare(a.d || ''));
+  const semVis = [], visSemVenda = [];
+  semVenda.forEach(a => { const vs = vis.filter(v => fdMesmo(v, a.ref)), fez = vs.filter(v => v.status === 'Realizada').map(v => v.date).sort().pop(),
+    vai = vs.filter(v => v.date >= h && !['Realizada','Não compareceu'].includes(v.status)).sort((x, y) => (x.date + (x.time || '')).localeCompare(y.date + (y.time || '')))[0];
+    const it = { ...a, fez, vai }; (fez ? visSemVenda : semVis).push(it); });
+  const realSem = umPorCli(vis.filter(v => v.status === 'Realizada' && (v.date || '') >= ini && !vendeu(v) && !doOutro(v)).sort((a, b) => (b.date || '').localeCompare(a.date || '')));
+  const faltou = umPorCli(vis.filter(v => v.status === 'Não compareceu' && (v.date || '') >= ini && !doOutro(v) && !vis.some(o => o.id !== v.id && o.status !== 'Não compareceu' && fdMesmo(o, v) && (o.date || '') >= v.date)).sort((a, b) => (b.date || '').localeCompare(a.date || '')));
+  const pend = umPorCli(vis.filter(v => ['Pendente','Confirmada','Reagendada'].includes(v.status) && (v.date || '') >= ini).sort((a, b) => ((b.date || '') + (b.time || '')).localeCompare((a.date || '') + (a.time || '')))).reverse(); // v546: um por cliente (a visita mais recente)
+  const mIni = mesAtual() + '-01', mov = vis.filter(v => (v.date || '') >= mIni).length + (avaliacoes || []).filter(a => (a.corretorUid === p.uid || uidDaAv(a) === p.uid) && (a.data || '') >= mIni).length + resAll().filter(r => (r.dia || '') >= mIni && ((r.corretorUids || []).includes(p.uid))).length;
+  return { p, semVis, visSemVenda, realSem, faltou, pend, mov };
+}
+function cwZap(tel, nome){ const d = soDig(tel || ''); if (d.length < 10) return ''; const txt = encodeURIComponent(`Oi, ${primeiro(nomeBonito(nome || ''))}! Tudo bem?`);
+  return `<a href="https://wa.me/${d.replace(/^(?!55)/, '55')}?text=${txt}" target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp</a>`; }
+// v549: ficha completa do cliente (avaliações, cartas, visitas e reservas do mesmo cliente)
+window.cwFicha = i => {
+  const ref = (window._cwR || [])[i]; if (!ref) return;
+  const nomeReal = cwNomeCli(ref), nome = nomeReal ? nomeBonito(nomeReal) : 'Cliente sem nome', h = hojeISO();
+  const avs = (avaliacoes || []).filter(a => fdMesmo(a, ref)).sort((a, b) => (b.data || '').localeCompare(a.data || ''));
+  const cts = (cartas || []).filter(c => !c.arquivado && fdMesmo(c, ref));
+  const vis = fdVisTodas().filter(v => fdMesmo(v, ref)).sort((a, b) => ((b.date || '') + (b.time || '')).localeCompare((a.date || '') + (a.time || '')));
+  const res = resAll().filter(r => fdMesmo(r, ref)).filter((r, k, arr) => arr.findIndex(o => o.id === r.id) === k);
+  const tel = ref.telefone || ref.tel || avs.find(a => a.telefone)?.telefone || vis.find(v => v.telefone)?.telefone || '';
+  const d = soDig(tel).replace(/^55(?=\d{10,11}$)/, ''), foneTxt = d.length >= 10 ? `(${d.slice(0, 2)}) ${d.slice(2, -4)}-${d.slice(-4)}` : '';
+  const brl = n => Number(n) ? 'R$ ' + Number(n).toLocaleString('pt-BR', { maximumFractionDigits:0 }) : '';
+  const a0 = avs[0] || {}, donoU = cwUltDono(ref) || ref.corretorUid || '', cor = (pessoasRk().find(q => q.uid === donoU) || {}).nome || ref.corretorNome || '';
+  const cpf = cwCpf(ref.cpf || avs.find(a => soDig(a.cpf || '').length === 11)?.cpf || cts.find(c => soDig(c.cpf || '').length === 11)?.cpf || '');
+  const item = (rot, val) => val ? `<div class="cf-i"><small>${rot}</small><b>${val}</b></div>` : '';
+  const dataTs = t => { try { return dataBR(new Date(t).toISOString().slice(0, 10)).slice(0, 5); } catch(e) { return ''; } };
+  const dados = [item('Telefone', esc(foneTxt)), item('CPF', esc(cpf)), item('Corretor', esc(nomeBonito(cor))), item('Renda', a0.renda ? (isNaN(Number(a0.renda)) ? esc(a0.renda) : brl(a0.renda)) : cts[0]?.renda ? brl(cts[0].renda) : ''),
+    item('Parcela', esc(a0.parcela || '')), item('Empreendimento', esc(cts[0]?.empreendimento || vis[0]?.empreendimento || '')), item('Origem', esc(vis[0]?.origem || ''))].join('');
+  const sec = (t, n, corpo) => `<div class="cf-sec"><h4>${t}${n ? ` <em>${n}</em>` : ''}</h4>${corpo}</div>`;
+  const nada = '<div class="cw-vazio">Nada registrado</div>';
+  const htmlAv = avs.length ? avs.map(a => { const c = (GRUPOS_V[infoStatus(a.status).g] || {}).c || '#64748b';
+    const hs = (a.historico || []).map(x => ({ d:dataTs(x.em), st:String(x.status || '').trim().toUpperCase() })).filter(x => x.st).filter((x, k, arr) => !k || x.st !== arr[k - 1].st);
+    const hist = hs.length > 1 ? `<span class="cf-hist">${hs.slice(-4).map(x => `<i>${esc(x.d)} ${esc(x.st.toLowerCase())}</i>`).join('')}</span>` : '';
+    return `<div class="cf-l cf-av"><span><b>${a.data ? dataBR(a.data).slice(0, 5) : '—'} · ${esc(primeiro(nomeBonito(a.corretorNome || '')) || 'Sem corretor')}</b>${hist}</span><span class="cf-st" style="--c:${c}">${esc(String(a.status || 'Sem status').toLowerCase())}</span></div>`; }).join('') : nada;
+  const htmlCt = cts.length ? cts.map(c => `<div class="cf-l"><span class="cf-st" style="--c:${C_COR[c.status] || '#64748b'}">${esc(c.status)}</span><span><b>Carta de ${dataBR(c.data || '').slice(0, 5)}${c.validade ? ' · vale até ' + dataBR(c.validade).slice(0, 5) : ''}</b><small>${[brl(c.valor) && 'valor ' + brl(c.valor), brl(c.subsidio) && 'subsídio ' + brl(c.subsidio), c.banco ? esc(c.banco) : '', c.empreendimento ? esc(c.empreendimento) : ''].filter(Boolean).join(' · ')}</small></span></div>`).join('') : nada;
+  const htmlVis = vis.length ? vis.map(v => `<div class="cf-l" role="button" tabindex="0" onclick="cwFichaFecha();editarVisita('${v.id}')"><span class="cf-st" style="--c:${ST_COR[v.status] || '#64748b'}">${esc(v.status)}</span><span><b>${v.date === h ? 'Hoje' : dataBR(v.date || '').slice(0, 5)}${v.time ? ' às ' + esc(v.time) : ''}${v.empreendimento ? ' · ' + esc(v.empreendimento) : ''}</b><small>${[esc(nomeBonito(v.corretorNome || '')), v.sdrNome ? 'SDR ' + esc(primeiro(v.sdrNome)) : '', v.resultado === 'fechou' ? 'fechou' : v.resultado === 'nao_fechou' ? 'não fechou' + (v.resultadoMotivo ? ': ' + esc(v.resultadoMotivo) : '') : '', v.obs ? esc(String(v.obs).slice(0, 80)) : ''].filter(Boolean).join(' · ')}</small></span><span class="cw-seta">›</span></div>`).join('') : nada;
+  const htmlRes = res.length ? res.map(r => `<div class="cf-l">${pillEtapa(etapaDe(r))}<span><b>${esc(r.empreendimento || 'Reserva')} · ${dataBR(r.dia || '').slice(0, 5)}</b><small>${[brl(r.valor), esc(r.corretorTexto || '')].filter(Boolean).join(' · ')}</small></span></div>`).join('') : '';
+  const zapBt = d.length >= 10 ? `<a class="btn btn-ghost cf-bt" href="https://wa.me/55${d}?text=${encodeURIComponent('Oi, ' + primeiro(nome) + '! Tudo bem?')}" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-ghost cf-bt" href="tel:${d}">Ligar</a>` : '';
+  document.getElementById('cwFichaM')?.remove();
+  const el = document.createElement('div'); el.id = 'cwFichaM'; el.className = 'tc-fundo'; el.onclick = e => { if (e.target === el) cwFichaFecha(); };
+  el.innerHTML = `<div class="tc-sheet cf-sheet" role="dialog" aria-label="Ficha de ${esc(nome)}"><div class="tc-top cf-top"><button type="button" class="cf-x" onclick="cwFichaFecha()" aria-label="Fechar">✕</button><small>Ficha do cliente</small><b>${esc(nome)}</b></div>
+    <div class="cf-corpo">${nomeReal ? '' : `<div class="cf-nome"><input id="cwNomeTxt" class="cf-txt" maxlength="80" placeholder="Nome do cliente"><button type="button" class="btn btn-primary cf-bt" onclick="cwSalvarNome()">Salvar nome</button></div>`}<div class="cf-dados">${dados}</div>
+    <div class="cf-acoes">${zapBt}<button type="button" class="btn btn-primary cf-bt" onclick="cwFichaVisita()">Marcar visita</button></div>
+    ${(() => { const fbs = cwFbs(ref); return `<div class="cf-sec cf-fb"><h4>Atualização do cliente${fbs.length ? ` <em>${fbs.length}</em>` : ''}</h4>${fbs.map(f => `<div class="cf-fbi"><p>${esc(f.t)}</p><small>${esc(primeiro(nomeBonito(f.por || '')))} · ${new Date(f.em).toLocaleDateString('pt-BR', { day:'2-digit', month:'2-digit' })} às ${new Date(f.em).toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' })}</small></div>`).join('') || '<div class="cw-vazio">Nenhuma atualização ainda</div>'}
+      ${cwSoEu() ? '' : '<textarea id="cwFbTxt" class="cf-txt" rows="3" maxlength="600" placeholder="Nova atualização"></textarea><button type="button" class="btn btn-primary btn-block cf-fbbt" onclick="cwSalvarFb()">Salvar atualização</button>'}</div>`; })()}
+    ${sec('Crédito', avs.length, htmlAv)}${sec('Cartas', cts.length, htmlCt)}${sec('Visitas', vis.length, htmlVis)}${htmlRes ? sec('Reservas', res.length, htmlRes) : ''}</div></div>`;
+  window._cwFichaRef = { nome, tel }; window._cwFichaObj = ref; window._cwFichaI = i;
+  document.body.appendChild(el);
+};
+window.cwFichaFecha = () => document.getElementById('cwFichaM')?.remove();
+window.cwFichaVisita = () => { const f = window._cwFichaRef || {}; cwFichaFecha(); abrirFormVisita(null);
+  setTimeout(() => { try { if ($('vmCliente')) $('vmCliente').value = f.nome || ''; if ($('vmFone')) $('vmFone').value = f.tel || ''; } catch(e) {} }, 120); };
+function renderCarteira(soDados){
+  if (!$('cwCorpo')) return;
+  if (!soDados && !cwSoEu()) acAssinar();
+  const pessoas = cwSoEu() ? [{ uid:uidAtual, nome:perfil.nome, equipe:perfil.equipe || '', papel:'corretor' }] : acPessoas().filter(p => p.papel !== 'sdr'), h = hojeISO();
+  if (cwSoEu()) cwSel = uidAtual;
+  const h1 = document.querySelector('#v-carteira h1'); if (h1) h1.textContent = cwSoEu() ? 'Minha carteira' : 'Carteira dos afilhados';
+  if (cwSel && !pessoas.some(p => p.uid === cwSel)) cwSel = '';
+  if ($('cwFiltros')) $('cwFiltros').innerHTML = '';
+  const anjosCw = rkPessoas.filter(a => a.papel === 'anjo' && a.status === 'ativo').sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+  const chipsCw = souGerente() || souCoord() ? `<div class="cw-chips">${[['todas', 'Todos'], ...anjosCw.map(a => ['anjo:' + a.uid, primeiro(nomeBonito(a.nome))])].map(([v, t]) => `<button type="button" class="${(acEq || 'todas') === v ? 'on' : ''}" onclick="acEq='${v}';renderCarteira()">${esc(t)}</button>`).join('')}</div>` : '';
+  const ini = n => esc(nomeBonito(n || '?').split(' ').slice(0, 2).map(w => w[0]).join(''));
+  const dia = d => d === h ? 'hoje' : d ? dataBR(d).slice(0, 5) : '';
+  if (!cwSel) {
+    let ls = pessoas.map(p => { try { return cwDados(p); } catch(e) { console.warn('carteira', p.uid, e); return null; } }).filter(Boolean);
+    const n = x => CW_SEC.reduce((s2, [k]) => s2 + x[k].length, 0);
+    ls.sort((a, b) => n(b) - n(a) || (a.mov ? 1 : 0) - (b.mov ? 1 : 0) || a.p.nome.localeCompare(b.p.nome, 'pt-BR'));
+    const tot = k => ls.reduce((s2, x) => s2 + x[k].length, 0);
+    $('cwResumo').innerHTML = chipsCw + (ls.length ? `<div class="cw-tot">${CW_SEC.map(([k, t, c]) => `<button type="button" style="--c:${c}" class="${cwFiltro === k ? 'on' : ''}" onclick="cwFilt('${k}')"><b>${tot(k)}</b><span>${t}</span></button>`).join('')}</div>` : '');
+    if (cwFiltro) ls = ls.filter(x => x[cwFiltro].length).sort((a, b) => b[cwFiltro].length - a[cwFiltro].length);
+    $('cwCorpo').innerHTML = !ls.length ? vazio(souAnjo() && !membrosAnjo().length ? 'Nenhum corretor ligado a você ainda' : 'Nada para mostrar', '')
+      : `<div class="card cw-lista">${ls.map(x => { const tags = CW_SEC.filter(([k]) => x[k].length && (!cwFiltro || cwFiltro === k)).map(([k, t, c, um, varios]) => `<i style="--c:${c}">${x[k].length} ${x[k].length > 1 ? varios : um}</i>`).join('');
+        const foto = (pessoasRk().find(q => q.uid === x.p.uid) || x.p).foto;
+        return `<button type="button" class="cw-row" onclick="cwEscolher('${x.p.uid}')">${foto ? `<img class="cw-av" src="${esc(foto)}" alt="">` : `<span class="cw-av">${ini(x.p.nome)}</span>`}<span class="cw-nm"><b>${esc(nomeBonito(x.p.nome))}</b><span class="cw-tags">${tags || (x.mov ? '<i class="ok">Em dia</i>' : '<i class="parado">Sem movimento no mês</i>')}</span></span><span class="cw-seta">›</span></button>`; }).join('')}</div>`;
+    return;
+  }
+  const x = cwDados(pessoas.find(p => p.uid === cwSel));
+  if (!cwFoco || !CW_SEC.some(([k]) => k === cwFoco)) cwFoco = (CW_SEC.find(([k]) => x[k].length) || CW_SEC[0])[0];
+  $('cwResumo').innerHTML = `<div class="cw-cab">${cwSoEu() ? '' : `<button type="button" class="cw-volta" onclick="cwEscolher('')">‹ Todos</button>`}<span class="cw-av g">${ini(x.p.nome)}</span><b>${esc(nomeBonito(x.p.nome))}</b></div>
+    <div class="cw-tabs" role="tablist">${CW_SEC.map(([k, t, c]) => `<button type="button" role="tab" style="--c:${c}" class="${cwFoco === k ? 'on' : ''}" onclick="cwTab('${k}')"><b>${x[k].length}</b><span>${t}</span></button>`).join('')}</div>`;
+  const zap = (tel, nome) => { const d = soDig(tel || ''); if (d.length < 10) return ''; return `<a class="cw-zap" href="https://wa.me/${d.replace(/^(?!55)/, '55')}?text=${encodeURIComponent('Oi, ' + primeiro(nomeBonito(nome || '')) + '! Tudo bem?')}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Chamar no WhatsApp" aria-label="WhatsApp">${IC.wa || 'WhatsApp'}</a>`; };
+  const baixa = v => cwFoco === 'pend' && v.date <= h ? `<button type="button" class="cw-bx ok" onclick="event.stopPropagation();mudarStatus('${v.id}','Realizada')">Veio</button><button type="button" class="cw-bx" onclick="event.stopPropagation();mudarStatus('${v.id}','Não compareceu')">Não veio</button>` : cwFoco === 'faltou' ? `<button type="button" class="cw-bx" onclick="event.stopPropagation();editarVisita('${v.id}')">Remarcar</button>` : '';
+  window._cwR = [];
+  const fone = t => { const d = soDig(t || '').replace(/^55(?=\d{10,11}$)/, ''); return d.length >= 10 ? `(${d.slice(0, 2)}) ${d.slice(2, -4)}-${d.slice(-4)}` : ''; };
+  const brl = n => Number(n) ? 'R$ ' + Number(n).toLocaleString('pt-BR', { maximumFractionDigits:0 }) : '';
+  const linha = (ref, nome, info, extra = '') => { const i = window._cwR.push(ref) - 1;
+    const fb = cwFbs(ref)[0];
+    return `<div class="cw-it" role="button" tabindex="0" onclick="cwFicha(${i})" onkeydown="if(event.key==='Enter')cwFicha(${i})"><span><b>${esc(nomeBonito(nome || 'Cliente'))}</b><small>${info.filter(Boolean).join(' · ')}</small>${fb ? `<small class="cw-fb">💬 ${esc(fb.t.slice(0, 90))}${fb.t.length > 90 ? '…' : ''} <i>${new Date(fb.em).toLocaleDateString('pt-BR', { day:'2-digit', month:'2-digit' })}</i></small>` : '<small class="cw-fb sem">Sem atualização</small>'}</span>${extra}${zap(ref.telefone || ref.tel, nome)}</div>`; };
+  const l = x[cwFoco];
+  const itens = cwFoco === 'semVis' || cwFoco === 'visSemVenda'
+    ? l.map(a => { const o = a.ref || {}; return linha(o, a.nome, [esc(String(o.status || 'Aprovado').toLowerCase().replace(/^\w/, c => c.toUpperCase())) + ' em ' + dia(a.d), fone(o.telefone), o.renda ? 'renda ' + (isNaN(Number(o.renda)) ? esc(o.renda) : brl(o.renda)) : '', o.parcela ? 'parcela ' + esc(o.parcela) : '', o.empreendimento ? esc(o.empreendimento) : '', a.fez ? 'visitou em ' + dia(a.fez) : '', a.vai ? '<em class="ok">visita ' + dia(a.vai.date) + '</em>' : '']); })
+    : l.map(v => linha(v, v.cliente, [dia(v.date) + (v.time ? ' às ' + esc(v.time) : ''), fone(v.telefone), v.empreendimento ? esc(v.empreendimento) : '', v.avaliacao ? esc(v.avaliacao) : '', v.origem ? esc(v.origem) : '', v.resultadoMotivo ? 'não fechou: ' + esc(v.resultadoMotivo) : '', cwFoco === 'pend' && v.date < h ? '<em>sem baixa</em>' : ''], baixa(v)));
+  $('cwCorpo').innerHTML = l.length ? `<div class="card cw-itens">${itens.join('')}</div>` : `<div class="card cw-ok">Nenhum cliente aqui</div>`;
+}
+window.renderCarteira = renderCarteira;
 function renderAcomp(soDados){
   if (!$('acCorpo')) return;
   if (!soDados) acAssinar();
@@ -15789,6 +15999,31 @@ const BF_BOAS = {
   coord:{ f:'Tenda × Tropa de Elite. Começou o duelo.', it:['5 reservas da equipe liberam <b>FRD 500</b>; 7 e 10 rendem mais.','Passou de 10? Você pode tomar os prêmios da outra equipe.','E como corretor: 2 vendas suas = <b>60%</b> em todas.','Placar ao vivo na aba <b>Black Friday</b>, ao lado do Bolsão.'] },
   cor:{ f:'Sua comissão nunca esteve tão alta.', it:['Fechou 1 venda: ela vai para <b>55%</b>.','Fechou 2: <b>60%</b> em todas as vendas da Black.','Acompanhe na aba <b>Black Friday</b>, ao lado do Bolsão.'] },
   ger:{ f:'Semana de arrancada para o time inteiro.', it:['Acompanhe SDRs, anjos, coordenadores e corretores na aba <b>Black Friday</b>.','Visitas das SDRs só valem depois que você ou a Stefanne validam.','Os prêmios caem sozinhos na Carteira Frade.'] } };
+// v549 (Allan, 14/12): apresentação da aba Carteira dos afilhados, uma vez, na próxima entrada de cada anjo
+const TUT_CW = [
+  { t:'Aba nova para você', s:'Carteira dos afilhados', h:'<div class="tc-ico">👼</div><p>Tudo o que está parado com os seus afilhados agora fica num lugar só, cliente por cliente.</p>' },
+  { t:'O que cada número mostra', s:'Os 5 totais do topo', h:`<ul class="tc-l">${[['#ea580c','Aprovado sem visita','aprovado que ainda não veio visitar'],['#7c3aed','Aprovado que visitou','visitou e ainda não fechou'],['#2563eb','Visita sem venda','visita realizada que não virou reserva'],['#dc2626','Faltou','marcou, não veio e não foi remarcado'],['#d97706','Pendente','visita sem baixa ou marcada']].map(([c, t, d]) => `<li><i style="background:${c}"></i><span><b>${t}</b><small>${d}</small></span></li>`).join('')}</ul>` },
+  { t:'Toque no afilhado', s:'Os clientes dele, separados', h:'<div class="tc-mock"><div class="tc-row"><span class="tc-av">AB</span><span><b>Nome do afilhado</b><em><i style="--c:#ea580c">2 aprovados sem visita</i><i style="--c:#dc2626">1 falta</i></em></span><span class="tc-seta">›</span></div></div><p>Na lista, quem tem mais clientes parados aparece primeiro. Tocando, você vê cada cliente na sua aba.</p>' },
+  { t:'Resolva ali mesmo', s:'Sem sair da tela', h:'<div class="tc-bts"><span class="tc-b ok">Veio</span><span class="tc-b">Não veio</span><span class="tc-b">Remarcar</span><span class="tc-z">WhatsApp</span></div><p>Dê baixa na visita, remarque quem faltou e chame o cliente no WhatsApp. Tocando no cliente, a visita abre.</p>' },
+  { t:'A lista se limpa sozinha', s:'Meta: carteira zerada', h:'<div class="tc-ico">✅</div><p>Quando o afilhado dá baixa, remarca ou fecha a reserva, o cliente sai da lista na hora.</p>' }];
+let tutCwI = 0;
+function tutCarteira(){
+  if (!souAnjo() || document.getElementById('tutCw') || !perfil || perfil.tutCarteira) return;
+  const k = 'tutCw_' + uidAtual; try { if (localStorage.getItem(k)) return; } catch(e) {}
+  tutCwI = 0; const el = document.createElement('div'); el.id = 'tutCw'; el.className = 'tc-fundo'; document.body.appendChild(el); tutCwDesenha();
+}
+function tutCwDesenha(){
+  const el = $('tutCw'); if (!el) return; const p = TUT_CW[tutCwI], ult = tutCwI === TUT_CW.length - 1;
+  el.innerHTML = `<div class="tc-sheet" role="dialog" aria-label="Carteira dos afilhados"><div class="tc-top"><small>${esc(p.s)}</small><b>${esc(p.t)}</b></div>
+    <div class="tc-corpo">${p.h}</div>
+    <div class="tc-pe"><span class="tc-dots">${TUT_CW.map((x, i) => `<i class="${i === tutCwI ? 'on' : ''}"></i>`).join('')}</span>
+      <span>${tutCwI ? '<button type="button" class="btn btn-ghost" onclick="tutCwPasso(-1)">Voltar</button>' : ''}<button type="button" class="btn btn-primary" onclick="${ult ? 'tutCwFim()' : 'tutCwPasso(1)'}">${ult ? 'Abrir minha carteira' : 'Próximo'}</button></span></div></div>`;
+}
+window.tutCwPasso = d => { tutCwI = Math.max(0, Math.min(TUT_CW.length - 1, tutCwI + d)); tutCwDesenha(); };
+window.tutCwFim = () => { try { localStorage.setItem('tutCw_' + uidAtual, String(Date.now())); } catch(e) {}
+  setDoc(doc(db,'perfis',uidAtual), { tutCarteira:Date.now() }, { merge:true }).catch(() => {});
+  if (perfil) perfil.tutCarteira = Date.now(); const el = $('tutCw'); if (el) el.remove(); setView('carteira'); window.scrollTo(0, 0); };
+window.tutCarteira = tutCarteira;
 function bfBoasVindas(){
   if (!souAtivo() || !bfLiberada() || bfAcabou() || document.getElementById('bfBoas')) return;
   const p = bfPapel() || (bfGestao() ? 'ger' : ''); if (!p || !BF_BOAS[p]) return;
@@ -15854,6 +16089,7 @@ function pintarBF(){
   if (bar) { bar.classList.toggle('bf-duo', bvOn ? bzVis2 : ((pode || spoiler) && bzVis)); bar.classList.toggle('bv-duo', bvOn && bzVis2); }
   if (pode && perfilOk && carregado.ranking && !document.getElementById('frAbre')) setTimeout(bfBoasVindas, 600);
   { const ah = $('avisosHoje'); if (ah) { let hh = ''; try { hh = view === 'hoje' ? htmlAvisosHoje() : ''; } catch(e) {} if (ah._h !== hh) { ah.innerHTML = hh; ah._h = hh; } } }
+  { const cf = $('cwHojeFaixa'); if (cf) { let hh = ''; try { hh = view === 'hoje' ? htmlCwHoje() : ''; } catch(e) {} if (cf._h !== hh) { cf.innerHTML = hh; cf._h = hh; } } }
   const fh = $('bfHojeFaixa'); if (fh) { const hh = view === 'hoje' ? htmlBfHojeFaixa() : ''; if (fh._h !== hh) { fh.innerHTML = hh; fh._h = hh; } }
   const el = $('bfCorpo'); if (!el || view !== 'blackfriday') { if (_bfTick) { clearInterval(_bfTick); _bfTick = null; } return; }
   if (el.contains(document.activeElement) && document.activeElement.matches?.('summary,button')) {}
@@ -22052,7 +22288,9 @@ window.visitaDeSdr = visitaDeSdr;
 const SDR_MEDIA_PADRAO = 3, SDR_MIN_LEADS = 10;
 // v468 (Allan, 27/11): de 24/11 em diante o dia da SDR conta com 7 leads novos; os dias antes continuam com 10
 const SDR_MIN_DESDE = '2026-11-24', SDR_MIN_NOVO = 7;
-const sdrMinLeads = dia => String(dia || '') >= SDR_MIN_DESDE ? SDR_MIN_NOVO : SDR_MIN_LEADS;
+// v548 (Allan, 14/12): de dezembro em diante o dia da SDR volta a contar só com 10 leads novos (média de até 3 por doc); novembro fica como estava
+const SDR_MIN_DEZ = '2026-12-01';
+const sdrMinLeads = dia => String(dia || '') >= SDR_MIN_DEZ ? SDR_MIN_LEADS : String(dia || '') >= SDR_MIN_DESDE ? SDR_MIN_NOVO : SDR_MIN_LEADS;
 function diasNaMedia(dias, max){ const lim = Number(max) || SDR_MEDIA_PADRAO, por = {};
   (dias || []).forEach(d => { const o = por[d.dia] || (por[d.dia] = { dia:d.dia, leads:0, docs:0 }); o.leads += d.leads; o.docs += d.docs; });
   return Object.values(por).filter(d => d.leads >= sdrMinLeads(d.dia) && d.docs > 0 && d.leads / d.docs <= lim).sort((a,b) => a.dia.localeCompare(b.dia)); }
@@ -22067,7 +22305,7 @@ function renderSdrsMedia(){
   const meses = []; for (let m = atual, i = 0; m >= MES_INICIO && i < 24; i++) { meses.push(m); const [a, b] = m.split('-').map(Number); m = iso(new Date(a, b - 2, 1)).slice(0, 7); }
   $('smMes').innerHTML = meses.map(m => `<option value="${m}" ${m === smMes ? 'selected' : ''}>${nomeMes(m)}</option>`).join('');
   const de = smMes + '-01', ate0 = fimDoMes(smMes), h = hojeISO(), ate = ate0 > h ? h : ate0, lim = SDR_MEDIA_PADRAO;
-  $('smSub').textContent = `${nomeMes(smMes)} · o dia conta com ${SDR_MIN_LEADS} ou mais leads novos (${SDR_MIN_NOVO} ou mais a partir de 24/11) e média de até ${lim} leads por doc (DOC + CPF, novos e recuperados)`;
+  $('smSub').textContent = `${nomeMes(smMes)} · dia na média: ${sdrMinLeads(smMes + '-01')} ou mais leads novos e até ${lim} leads por doc (DOC + CPF)`;
   const l = rankingSdr(de, ate).filter(x => x.dias.length);
   if (!l.length) { el.innerHTML = `<div class="card"><p class="muted" style="margin:0">Nenhum resumo de SDR em ${nomeMes(smMes)}.</p></div>`; return; }
   const fmt = n => n.toLocaleString('pt-BR', { maximumFractionDigits:2 });
