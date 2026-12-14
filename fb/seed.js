@@ -1,19 +1,19 @@
 // Dados inventados da demonstração, montados em volta do dia de hoje (nenhum dado real)
 const P = [
-    ['u_ger', 'Carlos Menezes', 'gerente', '', 'gerente@demo.com'],
-    ['u_coo', 'Patrícia Lopes', 'coordenador', 'eq2', 'coordenador@demo.com'],
-    ['u_anj1', 'Rafael Duarte', 'anjo', 'eq1', 'anjo@demo.com'],
-    ['u_anj2', 'Juliana Prado', 'anjo', 'eq2', 'anjo2@demo.com'],
-    ['u_c1', 'Bruno Almeida', 'corretor', 'eq1', 'corretor@demo.com'],
-    ['u_c2', 'Larissa Cunha', 'corretor', 'eq1', 'larissa@demo.com'],
-    ['u_c3', 'Diego Martins', 'corretor', 'eq1', 'diego@demo.com'],
-    ['u_c4', 'Fernanda Rocha', 'corretor', 'eq1', 'fernanda@demo.com'],
-    ['u_c5', 'Thiago Farias', 'corretor', 'eq2', 'thiago@demo.com'],
-    ['u_c6', 'Mariana Lima', 'corretor', 'eq2', 'mariana@demo.com'],
-    ['u_c7', 'Gabriel Souza', 'corretor', 'eq2', 'gabriel@demo.com'],
-    ['u_c8', 'Aline Barros', 'corretor', 'eq2', 'aline@demo.com'],
-    ['u_sdr1', 'Beatriz Nunes', 'sdr', 'eq1', 'sdr@demo.com'],
-    ['u_sdr2', 'Renata Freitas', 'sdr', 'eq2', 'sdr2@demo.com']
+    ['u_ger', 'Gestor Teste', 'gerente', '', 'gerente@demo.com'],
+    ['u_coo', 'Coordenador Teste', 'coordenador', 'eq2', 'coordenador@demo.com'],
+    ['u_anj1', 'Anjo Teste', 'anjo', 'eq1', 'anjo@demo.com'],
+    ['u_anj2', 'Anjo Teste 2', 'anjo', 'eq2', 'anjo2@demo.com'],
+    ['u_c1', 'Corretor Teste', 'corretor', 'eq1', 'corretor@demo.com'],
+    ['u_c2', 'Corretor Teste 2', 'corretor', 'eq1', 'larissa@demo.com'],
+    ['u_c3', 'Corretor Teste 3', 'corretor', 'eq1', 'diego@demo.com'],
+    ['u_c4', 'Corretor Teste 4', 'corretor', 'eq1', 'fernanda@demo.com'],
+    ['u_c5', 'Corretor Teste 5', 'corretor', 'eq2', 'thiago@demo.com'],
+    ['u_c6', 'Corretor Teste 6', 'corretor', 'eq2', 'mariana@demo.com'],
+    ['u_c7', 'Corretor Teste 7', 'corretor', 'eq2', 'gabriel@demo.com'],
+    ['u_c8', 'Corretor Teste 8', 'corretor', 'eq2', 'aline@demo.com'],
+    ['u_sdr1', 'SDR Teste', 'sdr', 'eq1', 'sdr@demo.com'],
+    ['u_sdr2', 'SDR Teste 2', 'sdr', 'eq2', 'sdr2@demo.com']
   ];
 export const CONTAS = Object.fromEntries([...P.map(p => [p[4], p[0]]), ['novo@demo.com', 'u_novo']]);
 export function gerarSeed() {
@@ -31,15 +31,15 @@ export function gerarSeed() {
   const put = (p, o) => { DB[p] = o; };
 
   // ---------- equipes e pessoas ----------
-  put('equipes/eq1', { nome: 'Equipe Águia', icone: '🦅', ordem: 1 });
-  put('equipes/eq2', { nome: 'Equipe Leão', icone: '🦁', ordem: 2 });
+  put('equipes/eq1', { nome: 'Equipe Teste 1', icone: '🦅', ordem: 1 });
+  put('equipes/eq2', { nome: 'Equipe Teste 2', icone: '🦁', ordem: 2 });
   const membros = { u_anj1: ['u_c1', 'u_c2'], u_anj2: ['u_c5', 'u_c6'] };
   const contas = {};
   const inicio = ts(dia(-120));
   P.forEach(([uid, nome, papel, equipe, email], i) => {
     contas[email] = uid;
     const perfil = { nome, email, telefone: '(00) 9' + entre(1000, 9999) + '-' + entre(1000, 9999), papel, equipe, status: 'ativo', criadoEm: inicio + i * 3600e3, aprovadoEm: inicio + i * 3600e3, aprovadoPor: 'u_ger', foto: '' };
-    if (membros[uid]) perfil.membros = membros[uid];
+    if (membros[uid]) { perfil.membros = membros[uid]; perfil.membrosNomes = membros[uid].map(u => (P.find(x => x[0] === u) || [])[1] || ''); }
     put('perfis/' + uid, perfil);
     put('ranking_pessoas/' + uid, { nome, equipe, papel, status: 'ativo', criadoEm: perfil.criadoEm, bloqueadoEm: 0, membros: membros[uid] || [], foto: '', liberadoEm: 0, trocasEquipe: [] });
     put('usuarios/' + uid, { profile: { name: nome, nameSet: true, color: '#E65100', theme: 'auto', notif: false, notifMin: 15 }, tasks: [] });
@@ -184,7 +184,7 @@ export function gerarSeed() {
   for (let i = 1; i <= 14; i++) {
     const f = fone(), em = Date.now() - entre(1, 48) * 3600e3;
     put('bolsao/bz' + i, { criativo: pick(['Anúncio casa pronta', 'Anúncio subsídio', 'Anúncio sem entrada']), nome: cliente(), telefone: f.tel, telNorm: f.norm, origem: 'CRM', motivo: '', empreendimento: empNome(), obs: '', ref: '',
-      pegoPor: '', criadoEm: em, criadoPor: 'u_ger', criadoNome: 'Carlos Menezes', tentativas: 0, ordem: em, historico: [], status: 'livre' });
+      pegoPor: '', criadoEm: em, criadoPor: 'u_ger', criadoNome: 'Gestor Teste', tentativas: 0, ordem: em, historico: [], status: 'livre' });
   }
 
   // ---------- pastas para o correspondente ----------

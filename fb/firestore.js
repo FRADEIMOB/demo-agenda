@@ -1,6 +1,6 @@
 // Banco local da demonstração: mesma API usada pelo app, dados só neste navegador
 const CHAVE = 'demo_frade_db_v1';
-const SEED_VER = '1';
+const SEED_VER = '2';
 let D = new Map();
 
 async function carregar() {
